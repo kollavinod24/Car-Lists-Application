@@ -1,0 +1,56 @@
+.card-container {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.text-center {
+  text-align: center;
+  color: grey;
+  margin-bottom: 25px;
+  margin-left: 15px;
+}
+
+.user-card-container {
+  list-style-type: none;
+}
+
+.card {
+  background-color: white;
+  display: flex;              /* so image + text are side by side */
+  align-items: center;        /* vertically center */
+  height: 120px;
+  width: 300px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%; /* makes it circular */
+  object-fit: cover;  /* crop nicely */
+  margin-right: 20px;
+}
+
+.carmanuf {   /* <-- fixed class */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.carmanuf h1 {
+  font-size: 20px;
+  margin: 0;
+  color: #333;
+}
+
+.carmanuf p {
+  font-size: 14px;
+  margin: 5px 0 0 0;
+  color: #666;
+}
